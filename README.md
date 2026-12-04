@@ -12,8 +12,8 @@ This repository contains the official implementation of the paper:
 <p align="center">
 
   <h1 align="center">R3PM-Net: Real-time, Robust, Real-world Point Matching Network</h1>
-<p align="center"> <strong>AI4RWC@CVPRW 2026 - Oral Presentation</strong></p>
-  <h3 align="center"><a href="[https://arxiv.org/abs/2604.05060](https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/html/Kashefbahrami_R3PM-Net_Real-time_Robust_Real-world_Point_Matching_Network_CVPRW_2026_paper.html)">Paper</a> | <a href="https://yasiikb.github.io/R3PM-Net/">Project Page</a> | <a href="https://huggingface.co/datasets/YasiiKB/R3PM-Net">Dataset</a></h3>
+<p align="center"><strong>AI4RWC@CVPRW 2026 - Oral Presentation</strong></p>
+  <h3 align="center"><a href="https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/html/Kashefbahrami_R3PM-Net_Real-time_Robust_Real-world_Point_Matching_Network_CVPRW_2026_paper.html">Paper</a> | <a href="https://yasiikb.github.io/R3PM-Net/">Project Page</a> | <a href="https://huggingface.co/datasets/YasiiKB/R3PM-Net">Dataset</a></h3>
   <div align="center"></div>
 </p>
 <p align="center"> <img src="assets/r3pmnet_overview.png" width="95%"> </p>
