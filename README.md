@@ -246,6 +246,5 @@ If you find this repository useful, please consider citing:
     year      = {2026},
     pages     = {9174-9183}
 } 
-}
 ```
 
