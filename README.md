@@ -238,14 +238,14 @@ We adapted some codes from some awesome repositories including [Learning3D](http
 If you find this repository useful, please consider citing:
 
 ```bibtex
-@misc{kashefbahrami2026r3pmnetrealtimerobustrealworld,
-      title={R3PM-Net: Real-time, Robust, Real-world Point Matching Network}, 
-      author={Yasaman Kashefbahrami and Erkut Akdag and Panagiotis Meletis and Evgeniya Balmashnova and Dip Goswami and Egor Bondarau},
-      year={2026},
-      eprint={2604.05060},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2604.05060}, 
+@InProceedings{Kashefbahrami_2026_CVPR,
+    author    = {Kashefbahrami, Yasaman and Akdag, Erkut and Meletis, Panagiotis and Balmashnova, Evgeniya and Goswami, Dip and Bondarau, Egor},
+    title     = {R3PM-Net: Real-time, Robust, Real-world Point Matching Network},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2026},
+    pages     = {9174-9183}
+} 
 }
 ```
 
